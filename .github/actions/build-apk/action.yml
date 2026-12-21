@@ -103,3 +103,4 @@ runs:
       with:
         name: ${{ inputs.flavor }}-${{ inputs.buildType }}-apk
         path: ${{ steps.apk.outputs.path }}
+
